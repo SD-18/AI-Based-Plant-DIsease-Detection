@@ -1,0 +1,27 @@
+# ===== ENV =====
+.env
+.env.*
+
+# ===== PYTHON =====
+__pycache__/
+*.pyc
+venv/
+.env/
+*.pt
+*.pth
+*.h5
+
+# ===== NODE =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===== BUILD =====
+dist/
+build/
+.next/
+.expo/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db

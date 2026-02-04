@@ -1,0 +1,14 @@
+{
+  "disease": "Tea_Mosquito_Bug",
+  "confidence": 99.56,
+  "severity": "Mild",
+  "severity_percent": 4.93,
+  "all_probabilities": {
+    "Tea_Mosquito_Bug": 99.56,
+    "Blister_Blight": 0.26,
+    "Brown_Blight": 0.17,
+    "Healthy_leaves": 0.0,
+    "Leaf_Red_Rust": 0.0,
+    "Red_Spider_Mite": 0.0
+  }
+}
